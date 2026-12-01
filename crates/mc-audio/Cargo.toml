@@ -23,10 +23,10 @@ tempfile = "3.27.0"
 [target.'cfg(any(windows, target_os = "macos"))'.dependencies]
 cpal = "0.18.2"
 # Process names for the meeting-app lookup.
-sysinfo = { version = "0.39.6", default-features = false, features = ["system"] }
+sysinfo = { version = "0.40.4", default-features = false, features = ["system"] }
 
 [target.'cfg(windows)'.dependencies]
-wasapi = "0.26.0"
+wasapi = "0.27.0"
 
 # objc2 family (the line cpal already pulls in): process taps (14.4+), ScreenCaptureKit (13+), permissions.
 [target.'cfg(target_os = "macos")'.dependencies]
