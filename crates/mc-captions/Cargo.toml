@@ -15,7 +15,7 @@ windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_System_Co
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2-application-services = { version = "0.3.2", default-features = false, features = ["std", "AXError", "AXUIElement", "AXValue", "HIServices", "libc", "objc2"] }
 objc2-core-foundation = { version = "0.3.2", default-features = false, features = ["std", "alloc", "CFArray", "CFBase", "CFDictionary", "CFNumber", "CFString"] }
-sysinfo = { version = "0.39.6", default-features = false, features = ["system"] }
+sysinfo = { version = "0.40.4", default-features = false, features = ["system"] }
 
 [dependencies]
 mc-core = { path = "../mc-core" }
